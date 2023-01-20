@@ -3,6 +3,11 @@
 
 # Reading Notes
 ## Business or Mission Analysis - [Link](https://www.sebokwiki.org/wiki/Business_or_Mission_Analysis)
+* Need to understand the business before attempting to make a product for them
+* Not focused on specific functions, but rather more general operational actions (defines the problem, not a solution)
+* Can be elicited using mock-ups, demos, and modeling or analysis techniques
+* Operational concept/concept of operations (solution) typically drafted as a part of Mission Analysis (but is refined in a later stage - Stakeholder Needs and Requirements)
+* Must identify gaps, issues, and future evolutions for selected strategy - includes technical, business, security, and more - part of the OpsCon or ConOps draft
 
 ## Business or mission analysis process - 29148-2018 6.2
 
