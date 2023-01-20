@@ -1,9 +1,11 @@
 # Business Requirements Specification (BRS)
-*placeholder description*
+*Description of BRS here*
 
 # Reading Notes
 ## *Placeholder reading title 1*
 *add links to readings*
 
 # My Business Analysis
-*placeholder to describe what you did to prepare to create the BRS*
+*How I created my business requirements specifications
+
+Clearly describe your information literacy skills using terms from the Research / Information Literacy page and then: Describe your ability to acquire and apply new knowledge as needed, using appropriate learning strategies. Make yourself sound good.*
