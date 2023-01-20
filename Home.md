@@ -1,2 +1,2 @@
 # Welcome to the moldRemedReportProj wiki!
-This is a placeholder page for the site.
+This project intends to outline the full requirements needed by an independent mold assessor to accurately and quickly right the mold remediation protocols for any residential customer.
