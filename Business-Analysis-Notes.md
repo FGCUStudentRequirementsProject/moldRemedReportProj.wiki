@@ -107,6 +107,11 @@ A Business Requirements Specification document outlines the specific requirement
 * Step 4: Form a plan for Business Analysis to make the collection process smooth and successful. Determine what parts are the most relevant for the project and which things are most important to focus on.
 
 ## Research/Information Literacy - [Link](https://sites.google.com/site/profvanselow/success/research)
+* To ensure the information collected is good, only use reliable sources, cross-reference facts between multiple sources, and ensure to only collect facts and not fiction or opinion.
+     * Form a hypothesis while researching and keep evaluating the hypothesis throughout the research to collect accurate information.
+* Different types of sources are better at providing different kinds of information, and many sources found online have little credibility.
+     * Academic/scholarly articles are generally the most reliable sources. The school library provides access to academic databases and has many published papers in the library. Google Scholar is another reliable place to find academic articles.
+     * Search engines now have advanced search features that can aid in the research process (both on the internet and in databases).
 
 ## Business Analyst - Software Requirements Textbook (Weigers) Chapter 4
 
