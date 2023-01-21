@@ -101,6 +101,10 @@ A Business Requirements Specification document outlines the specific requirement
 * Project Constraints - Constraints relating to completing the project within the given cost and schedule.
 
 ## Business Analysis Process (Only first 4 steps) - [Link](https://www.bridging-the-gap.com/business-analysis-process/)
+* Step 1: Must familiarize yourself with the business before diving into the project to avoid miscommunication and misunderstanding. Also need to make sure the business knows what to expect from you.
+* Step 2: Determine the primary objectives for the business in relation to this project to prevent confusion later on (understand the scope the business cares about).
+* Step 3: Clearly define the scope of the project such that everyone knows what they need to contribute.
+* Step 4: Form a plan for Business Analysis to make the collection process smooth and successful. Determine what parts are the most relevant for the project and which things are most important to focus on.
 
 ## Research/Information Literacy - [Link](https://sites.google.com/site/profvanselow/success/research)
 
