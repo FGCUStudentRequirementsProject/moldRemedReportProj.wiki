@@ -141,8 +141,8 @@ Both divisions are owned and operated by Rick Kooyman. The reports written by TS
 
 ## 2.1. Guidance References
 * Company webpage - https://collierhomeinspector.com/
-* 29148-2018 - IEEE
-* SWEBOKv3 - IEEE
+* 29148-2018 - IEEE, 2018
+* SWEBOKv3 - IEEE, 2014
 
 
 # 3. Business Management Requirements
