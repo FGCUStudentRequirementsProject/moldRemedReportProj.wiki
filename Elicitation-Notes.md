@@ -30,3 +30,7 @@ Stakeholders can be identified by identifying anyone who will be affected by the
 * Business Rules - The rules that define or constrain particular focuses of a business.
 * Operational Environment - prioritize requirements and restraints when the software is executed within a business environment.
 * Organizational Environment - Focuses on supporting the business processes.
+
+
+## User Characteristics
+[User Characteristics](https://github.com/FGCUStudentRequirementsProject/moldRemedReportProj/wiki/User-Characteristics)
